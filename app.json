@@ -1,1 +1,20 @@
-{"expo":{"name":"GainsFreak","slug":"gainsfreak","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"dark","ios":{"supportsTablet":true},"android":{"package":"com.gainsfreak.app"}}}
+{
+  "expo": {
+    "name": "GainsFreak",
+    "slug": "gainsfreak",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.gainsfreak.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d0fe844e-a61e-4662-b4c0-5a06b6607844"
+      }
+    }
+  }
+}
